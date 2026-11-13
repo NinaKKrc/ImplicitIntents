@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">ImplicitIntents</string>
+    <string name="tW">Open Website</string>
+    <string name="btn">Open Website</string>
+    <string name="tW2">Open Website</string>
+    <string name="btn2">Open Location</string>
+    <string name="tW3">Open Website</string>
+    <string name="btn3">Share This Text</string>
 </resources>
